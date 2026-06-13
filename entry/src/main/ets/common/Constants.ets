@@ -1,0 +1,35 @@
+export class Constants {
+  static readonly APP_NAME: string = '汕头旅游'
+  static readonly DB_NAME: string = 'ShantouTravelDB.db'
+  static readonly DB_SECURITY_LEVEL: number = 3
+  static readonly PREF_NAME: string = 'app_preferences'
+  static readonly KEY_IS_LOGGED_IN: string = 'is_logged_in'
+  static readonly KEY_USER_ID: string = 'user_id'
+  static readonly KEY_USER_NAME: string = 'user_name'
+  static readonly KEY_REMEMBER_PASSWORD: string = 'remember_password'
+  static readonly KEY_SAVED_ACCOUNT: string = 'saved_account'
+  static readonly KEY_SAVED_PASSWORD: string = 'saved_password'
+  static readonly KEY_DARK_MODE: string = 'is_dark_mode'
+  static readonly SPLASH_DURATION: number = 2000
+  static readonly TABLE_SCENIC_SPOTS: string = 'scenic_spots'
+  static readonly TABLE_FOODS: string = 'foods'
+  static readonly TABLE_ARTICLES: string = 'articles'
+  static readonly TABLE_FAVORITES: string = 'favorites'
+  static readonly TABLE_HISTORY: string = 'history'
+  static readonly TABLE_USERS: string = 'users'
+  static readonly TABLE_BANNERS: string = 'banners'
+  static readonly TABLE_COMMENTS: string = 'comments'
+  static readonly TABLE_NOTIFICATIONS: string = 'notifications'
+  static readonly FAVORITE_TYPE_ARTICLE: string = 'article'
+  static readonly FAVORITE_TYPE_SCENIC: string = 'scenic'
+  static readonly FAVORITE_TYPE_FOOD: string = 'food'
+  static readonly PAGE_SIZE: number = 10
+  static readonly MAX_HISTORY_COUNT: number = 100
+  static readonly WEATHER_API_URL: string = 'https://wttr.in/Shantou?format=j1'
+  static readonly DOCK_HEIGHT: number = 52
+  static readonly DOCK_BOTTOM_MARGIN: number = 36
+  static readonly DOCK_WIDTH_RATIO: number = 0.85
+  static readonly DOCK_WIDTH_RATIO_TABLET: number = 0.42
+  static readonly DOCK_RADIUS: number = 26
+  static readonly SCROLL_BLUR_THRESHOLD: number = 50
+}

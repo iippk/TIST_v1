@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/LoginPage",
+    "pages/HomePage",
+    "pages/ScenicDetailPage",
+    "pages/FoodDetailPage",
+    "pages/ArticleDetailPage",
+    "pages/FavoritePage",
+    "pages/SearchPage",
+    "pages/ImagePreviewPage",
+    "pages/SettingsPage",
+    "pages/NotificationPage",
+    "pages/Index"
+  ]
+}

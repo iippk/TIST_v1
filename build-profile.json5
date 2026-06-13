@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Serkin\\.ohos\\config\\default_TIST_v1_sYjYh8u7wcEFFS4ROTVDaQgaMyHJ25KxbhGTmA7mXBQ=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B797DA02E4DCEE4C3F4C972BB0BE59C941315DF26538E0AA2C35929FD8F7A14DC104B0B26021CE6",
+          "profile": "C:\\Users\\Serkin\\.ohos\\config\\default_TIST_v1_sYjYh8u7wcEFFS4ROTVDaQgaMyHJ25KxbhGTmA7mXBQ=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Serkin\\.ohos\\config\\default_TIST_v1_sYjYh8u7wcEFFS4ROTVDaQgaMyHJ25KxbhGTmA7mXBQ=.p12",
+          "storePassword": "0000001B58680F24DC2689088DDAC11DFCA4A9FEC411655046605C7C1A3A6A2BB084573B3DBC14DE9BD589"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
